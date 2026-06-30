@@ -1,0 +1,44 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "@chronoflow/db": "*",
+    "@chronoflow/core": "*",
+    "@chronoflow/ai": "*",
+    "@chronoflow/jobs": "*",
+    "@tanstack/react-query": "^5.25.0",
+    "@trpc/client": "^11.0.0-rc.324",
+    "@trpc/server": "^11.0.0-rc.324",
+    "@trpc/react-query": "^11.0.0-rc.324",
+    "@trpc/next": "^11.0.0-rc.324",
+    "zod": "^3.22.4",
+    "react-hook-form": "^7.51.0",
+    "@hookform/resolvers": "^3.3.4",
+    "framer-motion": "^11.0.8",
+    "lucide-react": "^0.344.0",
+    "next-auth": "^4.24.6",
+    "@auth/prisma-adapter": "^2.0.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@chronoflow/ai",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@google/genai": "^2.10.0"
+  }
+}

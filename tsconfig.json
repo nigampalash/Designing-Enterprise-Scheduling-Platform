@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@chronoflow/db": ["packages/db/src"],
+      "@chronoflow/core": ["packages/core/src"],
+      "@chronoflow/ai": ["packages/ai/src"],
+      "@chronoflow/jobs": ["packages/jobs/src"]
+    }
+  },
+  "exclude": ["node_modules"]
+}
